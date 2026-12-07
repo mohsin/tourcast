@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-09",
+  "last_checked": "2026-12-07",
   "artists": [
     {
       "name": "BTS",
@@ -757,6 +757,132 @@
         }
       ],
       "notified": true
+    },
+    {
+      "name": "Khalid",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "tour_name": "It's Always Summer Somewhere Tour",
+      "india_likelihood": "Confirmed",
+      "india_gap_note": "India dates confirmed: Gurugram (Dec 13), Bengaluru (Dec 15), Mumbai (Dec 17) \u2014 follow directly from KL/Petaling Jaya (Dec 9), 4-day gap before Delhi stop",
+      "entries": [
+        {
+          "city": "Singapore",
+          "country": "Singapore",
+          "venue": "The Star Theatre",
+          "date": "2026-11-24",
+          "confirmed": true,
+          "source_url": "https://www.bandwagon.asia/articles/khalid-set-to-hit-singpore-this-november-as-part-of-his-it-s-always-summer-somewhere-tour"
+        },
+        {
+          "city": "Bangkok",
+          "country": "Thailand",
+          "venue": "UOB LIVE, EmSphere",
+          "date": "2026-11-29",
+          "confirmed": true,
+          "source_url": "https://uoblive.asia/event/khalid-its-always-summer-somewhere-tour"
+        },
+        {
+          "city": "Hong Kong",
+          "country": "Hong Kong",
+          "venue": "AsiaWorld-Expo, Hall 10",
+          "date": "2026-12-01",
+          "confirmed": true,
+          "source_url": "https://www.asiaworld-expo.com/en-us/whats-on/upcoming-events/events/khalid-live-in-hong-kong-2026/"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "venue": "Tokyo Garden Theater",
+          "date": "2026-12-03",
+          "confirmed": true,
+          "source_url": "https://metropolisjapan.com/events/khalid-tokyo-2026/"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "venue": "KINTEX Hall 10",
+          "date": "2026-12-05",
+          "confirmed": true,
+          "source_url": "https://www.livenation.asia/khalid-tickets-adp928417"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "venue": "Taipei International Convention Center (TICC)",
+          "date": "2026-12-07",
+          "confirmed": true,
+          "source_url": "https://www.livenation.asia/khalid-tickets-adp928417"
+        },
+        {
+          "city": "Petaling Jaya",
+          "country": "Malaysia",
+          "venue": "Idea Live Arena",
+          "date": "2026-12-09",
+          "confirmed": true,
+          "source_url": "https://www.livenation.asia/khalid-tickets-adp928417"
+        },
+        {
+          "city": "Gurugram",
+          "country": "India",
+          "venue": "HUDA Gymkhana Club",
+          "date": "2026-12-13",
+          "confirmed": true,
+          "source_url": "https://www.khalidofficial.com/tour/"
+        },
+        {
+          "city": "Bengaluru",
+          "country": "India",
+          "venue": "Bhartiya Mall",
+          "date": "2026-12-15",
+          "confirmed": true,
+          "source_url": "https://www.timeout.com/india/news/khalid-announces-india-tour-in-december-tickets-dates-and-venues-here-082126"
+        },
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "venue": "Nesco Hall 6",
+          "date": "2026-12-17",
+          "confirmed": true,
+          "source_url": "https://www.khalidofficial.com/tour/"
+        }
+      ],
+      "notified": false
+    },
+    {
+      "name": "The Chainsmokers",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "tour_name": "India Tour 2026 (Sunburn Festival)",
+      "india_likelihood": "Confirmed",
+      "india_gap_note": "India return: Mumbai Sunburn (Dec 18), Delhi NCR (Dec 19), Bengaluru (Dec 20) \u2014 5th India tour; Sunburn Festival headline slot in Mumbai + standalone dates",
+      "entries": [
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "venue": "Mahalaxmi Racecourse (Sunburn Festival)",
+          "date": "2026-12-18",
+          "confirmed": true,
+          "source_url": "https://rollingstoneindia.com/the-chainsmokers-india-tour-sunburn-festival-edm/"
+        },
+        {
+          "city": "Delhi NCR",
+          "country": "India",
+          "venue": "Gurugram (Indian Sneaker Festival)",
+          "date": "2026-12-19",
+          "confirmed": true,
+          "source_url": "https://rollingstoneindia.com/the-chainsmokers-india-tour-sunburn-festival-edm/"
+        },
+        {
+          "city": "Bengaluru",
+          "country": "India",
+          "venue": "NICE Grounds, Madavara",
+          "date": "2026-12-20",
+          "confirmed": true,
+          "source_url": "https://www.outlookindia.com/art-entertainment/hollywood/the-chainsmokers-india-tour-2026-duo-to-headline-sunburn-festival-in-mumbai"
+        }
+      ],
+      "notified": false
     }
   ]
 }
