@@ -847,7 +847,7 @@
           "source_url": "https://www.khalidofficial.com/tour/"
         }
       ],
-      "notified": false
+      "notified": true
     },
     {
       "name": "The Chainsmokers",
@@ -882,7 +882,7 @@
           "source_url": "https://www.outlookindia.com/art-entertainment/hollywood/the-chainsmokers-india-tour-2026-duo-to-headline-sunburn-festival-in-mumbai"
         }
       ],
-      "notified": false
+      "notified": true
     }
   ]
 }
