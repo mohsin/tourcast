@@ -791,7 +791,7 @@
           "source_url": "https://www.timeout.com/india/news/khalid-announces-india-tour-in-december-tickets-dates-and-venues-here-082126"
         }
       ],
-      "notified": false
+      "notified": true
     },
     {
       "name": "Burna Boy",
@@ -810,7 +810,7 @@
           "source_url": "https://www.timeout.com/india/news/rolling-loud-india-2026-burna-boy-metro-boomin-and-skepta-to-make-india-debuts-101926"
         }
       ],
-      "notified": false
+      "notified": true
     }
   ]
 }
